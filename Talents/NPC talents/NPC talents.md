@@ -1,7 +1,7 @@
 # NPC talents Overview
  
 %% Begin Waypoint %%
-- [[Adversary (Combat)]]
-- [[Adversary (Social)]]
+- [[GenesysStarWarsFFG2E.wiki/Talents/NPC talents/Adversary (Combat)]]
+- [[GenesysStarWarsFFG2E.wiki/Talents/NPC talents/Adversary (Social)]]
 
 %% End Waypoint %%
