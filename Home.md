@@ -1,5 +1,6 @@
 Welcome to the GenesysStarWarsFFG2E wiki!
 
+fixed by comet because jori can't use github
 # Talents
 * [NPC talents](https://github.com/DoppyRex3/GenesysStarWarsFFG2E/wiki/NPC%20talents/NPC%20talents.md)
 * [Tier 1](https://github.com/DoppyRex3/GenesysStarWarsFFG2E/wiki/Tier%201/Tier%201.md)
