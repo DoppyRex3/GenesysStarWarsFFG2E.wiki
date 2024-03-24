@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"7750d6b6d97ad6b0","x":240,"y":-300,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Convincing Demeanour.md"},
+		{"id":"9507b235eb116bed","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Black Market Contacts.md","x":-280,"y":-300,"width":400,"height":400},
+		{"id":"f0c7e5ce886395c2","x":-280,"y":200,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Convincing Demeanour.md"}
+	],
+	"edges":[]
+}

@@ -94,6 +94,7 @@
 - [[Stand Firm (Improved)]]
 - [[Steely Nerves]]
 - [[Strategic Form]]
+- [[Stroke Of Genius]]
 - [[Superhuman Reflexes]]
 - [[Superior Reflexes]]
 - [[Terrifying Kill]]

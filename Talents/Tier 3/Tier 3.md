@@ -16,6 +16,7 @@
 - [[Dead To Rights]]
 - [[Debilitating Shot]]
 - [[Defensive Slicing (Improved)]]
+- [[Dockyard Expertise]]
 - [[Dodge]]
 - [[Dra'hy Convergence]]
 - [[Dra'hy Form]]
