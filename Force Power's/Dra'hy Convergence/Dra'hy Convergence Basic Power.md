@@ -1,6 +1,6 @@
 Name: Dra'hy Convergence Basic Power
 Cost: 0 XP (Awarded Through Talent)
-Description: As an action make a **Mental Dra'hy Convergence Force Power Check Difficulty (2 + 1 Per Additional Weapon)**. The user may spend 2 force pips or 2 Success, to pick up one weapon of silhouette 0 that is within engaged range up to their maximum range. The default maximum range is short range. 
+Description: As an action make a **Mental Dra'hy Convergence Force Power Check Difficulty (2 + 1 Per Additional Weapon)**. The user may spend 2 force pips or 2 Success, to pick up one weapon of silhouette 0 that is within engaged range up to their maximum range. The default maximum range is short range. The user may spend 3 force pip or 2 advantage to increase maximum range by 1.
 
 The user can spend 2 force pip or 2 advantage to add 1 to a "Movement Pool" , that determines how many times a user can move a sabre between range bands. A user can move a sabre a single range band for a cost of 1 from the movement pool.  
 

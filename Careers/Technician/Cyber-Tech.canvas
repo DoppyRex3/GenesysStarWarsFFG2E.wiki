@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"c7b30aabc4ba9cec","x":320,"y":480,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Energy Transfer.md"},
+		{"id":"3573f5953a2b2185","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Surgeon.md","x":840,"y":1000,"width":400,"height":400},
+		{"id":"f05b7526a215e88d","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/More Machine Than Man.md","x":-200,"y":-40,"width":400,"height":400},
+		{"id":"aa5d27fc9932525f","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md","x":-200,"y":480,"width":400,"height":400},
+		{"id":"8d7a47d3c079ae4e","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/More Machine Than Man.md","x":-200,"y":1000,"width":400,"height":400},
+		{"id":"cf085ac67c1e3b58","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Durable.md","x":320,"y":1000,"width":400,"height":400},
+		{"id":"3730ed39ab86d806","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/More Machine Than Man.md","x":320,"y":1520,"width":400,"height":400},
+		{"id":"ffa1783c52e36b68","x":840,"y":1520,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Surgeon.md"},
+		{"id":"b29abcf368a7ac25","x":840,"y":2040,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Dedication.md"},
+		{"id":"071de6483b0dcd6e","x":-200,"y":2040,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Durable.md"},
+		{"id":"3060db485b019205","x":-720,"y":2040,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/More Machine Than Man.md"},
+		{"id":"6ad27cd70a786530","x":840,"y":-40,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md"},
+		{"id":"64c33f06cdf2a833","x":-720,"y":480,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Eye For Detail.md"},
+		{"id":"d819e401bf458c3f","x":-720,"y":-40,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Cyberneticist.md"},
+		{"id":"5f52474bd37f94ac","x":840,"y":480,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Cyberneticist.md"},
+		{"id":"6199cf8a1511e9e1","x":320,"y":-40,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Engineered Redundancies.md"}
+	],
+	"edges":[]
+}

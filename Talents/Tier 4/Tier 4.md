@@ -31,7 +31,6 @@
 - [[Enhanced Leader]]
 - [[Familiar Suns]]
 - [[Field Commander (Improved)]]
-- [[Flows Through All Things]]
 - [[Force Protection]]
 - [[Foregone Conclusion (Improved)]]
 - [[Form On Me]]
