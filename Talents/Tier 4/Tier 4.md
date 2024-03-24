@@ -94,6 +94,7 @@
 - [[Stand Firm]]
 - [[Sum Djem]]
 - [[Survival Of The Fittest]]
+- [[Tactical Evasion]]
 - [[Terrify (Improved)]]
 - [[Tinkerer]]
 - [[Transmogrify]]

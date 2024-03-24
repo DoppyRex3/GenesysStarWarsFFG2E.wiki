@@ -31,6 +31,7 @@
 - [[Freerunning]]
 - [[Full Throttle]]
 - [[Go Without]]
+- [[Guns Blazing]]
 - [[Hard Headed]]
 - [[Healing Trance]]
 - [[Hunters Quarry]]
