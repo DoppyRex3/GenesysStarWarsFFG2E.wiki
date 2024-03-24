@@ -1,7 +1,7 @@
 {
 	"nodes":[
+		{"id":"ce497e4992acb58e","x":-200,"y":-240,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md"},
 		{"id":"a8e7cf2248249682","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Enhanced Leader.md","x":320,"y":800,"width":400,"height":400},
-		{"id":"911dab39ff7ed208","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Grit.md","x":-200,"y":-240,"width":400,"height":400},
 		{"id":"4c77fbe2a2ce4dce","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Commanding Presence.md","x":320,"y":-240,"width":400,"height":400},
 		{"id":"3ee886463ec325b0","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Command.md","x":840,"y":-240,"width":400,"height":400},
 		{"id":"30354cbd7ae6e91a","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Durable.md","x":1360,"y":-240,"width":400,"height":400},
