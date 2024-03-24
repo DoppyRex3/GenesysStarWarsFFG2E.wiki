@@ -1,0 +1,43 @@
+{
+	"nodes":[
+		{"id":"01d5bf75e6711813","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md","x":-160,"y":-280,"width":400,"height":400},
+		{"id":"3b675ec58fbfc4bd","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Signature Vehicle.md","x":360,"y":240,"width":400,"height":400},
+		{"id":"23faa0edd0389efc","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Larger Project).md","x":880,"y":-280,"width":400,"height":400},
+		{"id":"ecf39d17d7cc69df","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Larger Project).md","x":880,"y":240,"width":400,"height":400},
+		{"id":"406bd6de485bc421","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Expert Engineer.md","x":360,"y":-280,"width":400,"height":400},
+		{"id":"9e78a80c240aa4f2","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Tuned-Maneuvering Thrusters).md","x":360,"y":760,"width":400,"height":400},
+		{"id":"4a0fd0d23abad3f2","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Bolstered Armour).md","x":880,"y":760,"width":400,"height":400},
+		{"id":"efc1f652b36f188c","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Fancy Paint Job).md","x":-160,"y":240,"width":400,"height":400},
+		{"id":"cde0b94d83af5b2e","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Expert Engineer.md","x":360,"y":1280,"width":400,"height":400},
+		{"id":"a5a59710c86409be","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Overstocked Ammo).md","x":-160,"y":760,"width":400,"height":400},
+		{"id":"226095bdca91d337","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Fortified Vacuum Seal).md","x":880,"y":1280,"width":400,"height":400},
+		{"id":"4e9f555b5407e5af","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Reinforced Frame).md","x":880,"y":1800,"width":400,"height":400},
+		{"id":"fbb8f2b11292e675","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Customized Cooling Unit).md","x":-160,"y":1280,"width":400,"height":400},
+		{"id":"089f83ec0e671ceb","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Signature Vehicle (Tuned-Maneuvering Thrusters).md","x":-160,"y":1800,"width":400,"height":400},
+		{"id":"b36a2edda8ff0906","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Not Today.md","x":360,"y":1800,"width":400,"height":400},
+		{"id":"faa6037ce0e7903b","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md","x":-680,"y":-280,"width":400,"height":400},
+		{"id":"499923ad1da2ced6","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Durable.md","x":-680,"y":760,"width":400,"height":400},
+		{"id":"a61d828b21d49823","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Black Market Contacts.md","x":-680,"y":240,"width":400,"height":400},
+		{"id":"f45e2d91f087ac88","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Black Market Contacts.md","x":-680,"y":1280,"width":400,"height":400},
+		{"id":"feefc323d159f267","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Dedication.md","x":-680,"y":1800,"width":400,"height":400},
+		{"id":"3deab15eb9b3e3b9","type":"text","text":"Career Skills: Astrogation, Cool, Engineering, Gunnery, Perception, Piloting (Planetary), Piloting (Riding), Piloting (Space)\nSpecialization Career Skills: Engineering, Gunnery, Knowledge (Underworld), Resilience","x":-680,"y":-400,"width":920,"height":80}
+	],
+	"edges":[
+		{"id":"0746352e9b49c65a","fromNode":"23faa0edd0389efc","fromSide":"bottom","toNode":"ecf39d17d7cc69df","toSide":"top","toEnd":"none"},
+		{"id":"99d18a58966560b7","fromNode":"406bd6de485bc421","fromSide":"bottom","toNode":"3b675ec58fbfc4bd","toSide":"top","toEnd":"none"},
+		{"id":"56905874d83341d1","fromNode":"9e78a80c240aa4f2","fromSide":"left","toNode":"a5a59710c86409be","toSide":"right","toEnd":"none"},
+		{"id":"0f16fd5d5c86a2bf","fromNode":"3b675ec58fbfc4bd","fromSide":"left","toNode":"efc1f652b36f188c","toSide":"right","toEnd":"none"},
+		{"id":"17a67ebd7c1cefb2","fromNode":"9e78a80c240aa4f2","fromSide":"right","toNode":"4a0fd0d23abad3f2","toSide":"left","toEnd":"none"},
+		{"id":"81975056c93bd0f0","fromNode":"9e78a80c240aa4f2","fromSide":"bottom","toNode":"cde0b94d83af5b2e","toSide":"top","toEnd":"none"},
+		{"id":"16d543ae8bd34a34","fromNode":"4a0fd0d23abad3f2","fromSide":"bottom","toNode":"226095bdca91d337","toSide":"top","toEnd":"none"},
+		{"id":"c9a644a04e26ea1c","fromNode":"226095bdca91d337","fromSide":"bottom","toNode":"4e9f555b5407e5af","toSide":"top","toEnd":"none"},
+		{"id":"4d93be5919aa3781","fromNode":"cde0b94d83af5b2e","fromSide":"left","toNode":"fbb8f2b11292e675","toSide":"right","toEnd":"none"},
+		{"id":"c7e8b31662fb84b3","fromNode":"fbb8f2b11292e675","fromSide":"bottom","toNode":"089f83ec0e671ceb","toSide":"top","toEnd":"none"},
+		{"id":"61425069d0fb6c87","fromNode":"cde0b94d83af5b2e","fromSide":"bottom","toNode":"b36a2edda8ff0906","toSide":"top","toEnd":"none"},
+		{"id":"9e781d0fe4a45045","fromNode":"faa6037ce0e7903b","fromSide":"bottom","toNode":"a61d828b21d49823","toSide":"top","toEnd":"none"},
+		{"id":"76f27cdab1682a1a","fromNode":"a61d828b21d49823","fromSide":"bottom","toNode":"499923ad1da2ced6","toSide":"top","toEnd":"none"},
+		{"id":"36f4a88459e5180b","fromNode":"499923ad1da2ced6","fromSide":"bottom","toNode":"f45e2d91f087ac88","toSide":"top","toEnd":"none"},
+		{"id":"f64c29e6f4087dbb","fromNode":"f45e2d91f087ac88","fromSide":"bottom","toNode":"feefc323d159f267","toSide":"top","toEnd":"none"},
+		{"id":"c64abcab7c7feffe","fromNode":"3b675ec58fbfc4bd","fromSide":"bottom","toNode":"9e78a80c240aa4f2","toSide":"top","toEnd":"none"}
+	]
+}

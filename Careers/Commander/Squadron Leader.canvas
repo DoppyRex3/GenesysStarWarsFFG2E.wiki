@@ -1,0 +1,43 @@
+{
+	"nodes":[
+		{"id":"1d2424ec10b948c2","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Grit.md","x":-160,"y":-280,"width":400,"height":400},
+		{"id":"322b7e99a4c61e2d","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Quick Strike.md","x":360,"y":-280,"width":400,"height":400},
+		{"id":"46443530cb48653a","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Let's Ride.md","x":880,"y":-280,"width":400,"height":400},
+		{"id":"766ec7d4d95e8b0a","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Defensive Driving.md","x":1400,"y":-280,"width":400,"height":400},
+		{"id":"5b264844ff0af162","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Field Commander.md","x":-160,"y":240,"width":400,"height":400},
+		{"id":"69b48b7d49e7b9f6","type":"text","text":"Career Skills: Cool, Discipline, Knowledge (Warfare), Leadership, Perception, Ranged (Light), Vigilance\nSpecialization Career Skills: Gunnery, Piloting (Planetary), Piloting (Space), Leadership","x":-160,"y":-400,"width":920,"height":80},
+		{"id":"0486734e84fd28c3","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Confidence.md","x":360,"y":240,"width":400,"height":400},
+		{"id":"7b844af3a541abb2","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Quick Strike.md","x":880,"y":240,"width":400,"height":400},
+		{"id":"6923661c6efca69e","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Grit.md","x":360,"y":760,"width":400,"height":400},
+		{"id":"30b9b6e3c19c97a5","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Command.md","x":360,"y":1280,"width":400,"height":400},
+		{"id":"d7cbe8056b18e193","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Command.md","x":-160,"y":760,"width":400,"height":400},
+		{"id":"d1b7549834646fad","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Field Commander (Improved).md","x":-160,"y":1280,"width":400,"height":400},
+		{"id":"689190d3d307f731","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Confidence.md","x":360,"y":1800,"width":400,"height":400},
+		{"id":"2c071fa8636e7470","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Tricky Target.md","x":1400,"y":1280,"width":400,"height":400},
+		{"id":"e4ed629cb04a922c","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Defensive Driving.md","x":1400,"y":760,"width":400,"height":400},
+		{"id":"d01bbd213756b3d6","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Full Stop.md","x":880,"y":760,"width":400,"height":400},
+		{"id":"58d1f7ce2ef1b2c3","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Brilliant Evasion.md","x":1400,"y":1800,"width":400,"height":400},
+		{"id":"88140d58c3d69dbb","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Durable.md","x":1400,"y":240,"width":400,"height":400},
+		{"id":"0e37a44aa06d19e3","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Dedication.md","x":880,"y":1800,"width":400,"height":400},
+		{"id":"f128fcb0ed39d3df","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Form On Me.md","x":880,"y":1280,"width":400,"height":400},
+		{"id":"4c2a27b0665510b1","type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 4/Master Leader.md","x":-160,"y":1800,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"c7fee68c330e0bba","fromNode":"689190d3d307f731","fromSide":"left","toNode":"4c2a27b0665510b1","toSide":"right","toEnd":"none"},
+		{"id":"f11a44a27ff93162","fromNode":"30b9b6e3c19c97a5","fromSide":"bottom","toNode":"689190d3d307f731","toSide":"top","toEnd":"none"},
+		{"id":"222757513ca6e4f3","fromNode":"f128fcb0ed39d3df","fromSide":"bottom","toNode":"0e37a44aa06d19e3","toSide":"top","toEnd":"none"},
+		{"id":"c191190006116fcb","fromNode":"2c071fa8636e7470","fromSide":"bottom","toNode":"58d1f7ce2ef1b2c3","toSide":"top","toEnd":"none"},
+		{"id":"2f07f6f51408be60","fromNode":"f128fcb0ed39d3df","fromSide":"right","toNode":"2c071fa8636e7470","toSide":"left","toEnd":"none"},
+		{"id":"e9c4b1c9001a8117","fromNode":"2c071fa8636e7470","fromSide":"top","toNode":"e4ed629cb04a922c","toSide":"bottom","toEnd":"none"},
+		{"id":"a990a7cfbdd2444c","fromNode":"f128fcb0ed39d3df","fromSide":"top","toNode":"d01bbd213756b3d6","toSide":"bottom","toEnd":"none"},
+		{"id":"a5c4cb18a7191dde","fromNode":"d01bbd213756b3d6","fromSide":"top","toNode":"7b844af3a541abb2","toSide":"bottom","toEnd":"none"},
+		{"id":"721eccdf8d6ad6ea","fromNode":"7b844af3a541abb2","fromSide":"right","toNode":"88140d58c3d69dbb","toSide":"left","toEnd":"none"},
+		{"id":"4594bfc2849bf31b","fromNode":"88140d58c3d69dbb","fromSide":"top","toNode":"766ec7d4d95e8b0a","toSide":"bottom","toEnd":"none"},
+		{"id":"fdd8f247799ab448","fromNode":"1d2424ec10b948c2","fromSide":"bottom","toNode":"5b264844ff0af162","toSide":"top","toEnd":"none"},
+		{"id":"1e1c8b8c4d7826d3","fromNode":"5b264844ff0af162","fromSide":"right","toNode":"0486734e84fd28c3","toSide":"left","toEnd":"none"},
+		{"id":"a34b047ebc0dbd17","fromNode":"5b264844ff0af162","fromSide":"bottom","toNode":"d7cbe8056b18e193","toSide":"top","toEnd":"none"},
+		{"id":"8c460ff32fde5f2c","fromNode":"d7cbe8056b18e193","fromSide":"bottom","toNode":"d1b7549834646fad","toSide":"top","toEnd":"none"},
+		{"id":"7fbc81d0ae36023f","fromNode":"0486734e84fd28c3","fromSide":"bottom","toNode":"6923661c6efca69e","toSide":"top","toEnd":"none"},
+		{"id":"330379fcf592767d","fromNode":"6923661c6efca69e","fromSide":"bottom","toNode":"30b9b6e3c19c97a5","toSide":"top","toEnd":"none"}
+	]
+}

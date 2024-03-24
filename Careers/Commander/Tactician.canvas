@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"8a996796698cab72","x":-280,"y":-280,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Outdoorsman.md"},
+		{"id":"1bcdad9ff55737af","x":240,"y":-280,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Commanding Presence.md"},
+		{"id":"34542cb01475aef2","x":-280,"y":240,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Outdoorsman.md"},
+		{"id":"c50bb2f189da5d4e","x":-280,"y":760,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 5/Natural Outdoorsman.md"},
+		{"id":"93f194a1d294aebf","x":760,"y":-280,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Toughened.md"},
+		{"id":"fcb61190ee0e89f4","x":1280,"y":-280,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Dodge.md"},
+		{"id":"4a6699be6541b6f3","x":760,"y":240,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 1/Quick Draw.md"},
+		{"id":"685438a97b83a861","x":240,"y":240,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 3/Field Commander.md"},
+		{"id":"70f735e92b5ae890","x":240,"y":760,"width":400,"height":400,"type":"file","file":"Mechanics/GenesysStarWarsFFG2E/GenesysStarWarsFFG2E.wiki/Talents/Tier 2/Confidence.md"}
+	],
+	"edges":[
+		{"id":"269c3bd095bf1488","fromNode":"8a996796698cab72","fromSide":"bottom","toNode":"34542cb01475aef2","toSide":"top"},
+		{"id":"0ffb0e4e8e18b3bc","fromNode":"34542cb01475aef2","fromSide":"bottom","toNode":"c50bb2f189da5d4e","toSide":"top"}
+	]
+}
