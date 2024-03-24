@@ -75,6 +75,7 @@
 - [[Not Today]]
 - [[One With the Universe]]
 - [[Overbalance]]
+- [[Overcharge]]
 - [[Parry (Supreme)]]
 - [[Power Of Darkness]]
 - [[Precision Strike]]
@@ -102,6 +103,7 @@
 - [[Trust No One]]
 - [[Trust Only The Force]]
 - [[Unrelenting Skeptic (Improved)]]
+- [[Utility Belt]]
 - [[Valuable Facts]]
 - [[Wise Warrior]]
 

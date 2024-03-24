@@ -11,6 +11,7 @@
 - [[Intuitive Deadeye]]
 - [[Intuitive Marksman]]
 - [[Master Of The Order]]
+- [[Overcharge (Supreme)]]
 - [[Precision Strike (Supreme)]]
 - [[Seize The Mantle]]
 - [[Seraphim (Improved)]]
