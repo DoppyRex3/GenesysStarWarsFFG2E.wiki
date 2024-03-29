@@ -8,4 +8,4 @@ When a weapon is within range of a target, as a maneuver you make direct it to m
 
 A Triumph may be spent to allow a weapon to make an **Out-Of-Turn Incidental Lightsabre Combat Check** against a target within the user's maximum range band - 1.
 
-Each round this power remains active a force user must commit a force die, to maintain it's effects.
+To maintain this effect beyond one round Commit 3 Force Die. 
