@@ -63,6 +63,7 @@
 - [[Second Chances]]
 - [[Secret Lore (Improved)]]
 - [[Secrets Of The Jedi (Improved)]]
+- [[Selective Detonation]]
 - [[Shortcut (Improved)]]
 - [[Signature Vehicle]]
 - [[Skilled Teacher]]
